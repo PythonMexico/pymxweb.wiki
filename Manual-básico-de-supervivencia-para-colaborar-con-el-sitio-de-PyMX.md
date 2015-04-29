@@ -72,9 +72,9 @@ Como arranco / instalo el proyecto en mi máquina?
 
 0. Asegurese de tener >= Python 3.3 instalado
 
-1. Debe crear un nuevo entorno virtual, ej: pyvenv ~/.virtualenvs/pyarweb
+1. Debe crear un nuevo entorno virtual, ej: pyvenv ~/.virtualenvs/pymxweb
 
-2. Activar tu entorno, ej: source ~/.virtualenvs/pyarweb/bin/activate
+2. Activar tu entorno, ej: source ~/.virtualenvs/pymxweb/bin/activate
 
 3. Clonar el repo y trabajar en TU branch
 

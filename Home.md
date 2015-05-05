@@ -1,1 +1,3 @@
-Welcome to the pymxweb wiki!
+Bienvenido(a) al wiki de pymxweb
+
+## [[Cómo colaborar en este proyecto]]
